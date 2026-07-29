@@ -1,0 +1,6 @@
+{
+  "name": "StudyXnote",
+  "description": "A modern study note sharing platform for school, college, and university students with text, image, and PDF note viewing, dark mode, and category filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
