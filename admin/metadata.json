@@ -1,0 +1,8 @@
+{
+  "name": "StudyX Notes Admin",
+  "description": "Admin dashboard for a note-sharing website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
